@@ -1,0 +1,8 @@
+{
+  "isLive": false,
+  "streamId": "stream-demo-001",
+  "streamUrl": "http://122.51.0.184:8080/demo/live.m3u8",
+  "liveId": null,
+  "startTime": null,
+  "stopTime": null
+}

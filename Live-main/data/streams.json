@@ -1,0 +1,15 @@
+[
+  {
+    "id": "stream-demo-001",
+    "name": "默认演示直播流",
+    "title": "默认演示直播流",
+    "url": "http://122.51.0.184:8080/demo/live.m3u8",
+    "streamUrl": "http://122.51.0.184:8080/demo/live.m3u8",
+    "type": "hls",
+    "description": "用于演示的默认直播流",
+    "enabled": true,
+    "status": "idle",
+    "createdAt": "2026-03-25T09:45:54.399208+00:00",
+    "updatedAt": "2026-03-25T09:45:54.399208+00:00"
+  }
+]
